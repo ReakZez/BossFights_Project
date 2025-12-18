@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Boss
+  - BasicEnemy
+  - Enemy
+  - PlayerBullet
+  - FireBall
+  - BossBullet
+  - LevelExit
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - groundLayer
+  - Player
+  - Enemy
+  - Boss
+  - EnemyProjectile
+  - Ground
+  - FireBall
+  - OneWayPlatform
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 1596830721
+    locked: 0
+  - name: Ground
+    uniqueID: 1986133851
+    locked: 0
+  - name: Player
+    uniqueID: 753854345
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: ForeGround
+    uniqueID: 3430932197
+    locked: 0
+  - name: UI
+    uniqueID: 919313895
+    locked: 0
+  - name: OneWayPlatform
+    uniqueID: 4023047373
+    locked: 0
+  m_RenderingLayers:
+  - Default
